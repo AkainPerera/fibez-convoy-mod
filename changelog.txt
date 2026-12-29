@@ -1,0 +1,11 @@
+CHANGELOG FOR FIBEZ CONVOY:
+
+1. TELEPORT FLYING CARS FIXED: I completely reverted the broken teleport logic. The script no longer tries to use pure mathematical projection, which caused cars to spawn floating in the sky. It now properly snaps them back to the ground nodes, just like the stable version you liked.
+
+2. MANIAC DRIVING STYLE: I restored the aggressive driving flag (1076369421). The AI will now ruthlessly overtake and aggressively push civilian cars out of the way to catch up with you.
+
+3. POLICE HATE (THREAT LEVEL): Restored the feature where the convoy goes into Combat Mode the exact second you get a 1-star wanted level, treating all cops as hostile enemies and shooting them on sight.
+
+4. MOMENTUM DAMPENING (STUTTER FIX): The convoy will naturally let off the gas and brake smoothly when they get within 40 meters of you. This completely eliminates the stuttering issue and stops them from rear-ending you at high speeds.
+
+5. UNSTICK LOGIC (STUCK FIX): I removed the aggressive task clearing (ClearAll) that was wiping their brains every 3 seconds. Now, they are allowed to natively reverse and steer around obstacles like traffic or cop cars without being interrupted. They will only be reset if they are completely deadlocked for over 10 seconds.
